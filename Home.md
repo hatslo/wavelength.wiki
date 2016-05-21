@@ -1,1 +1,1 @@
-Welcome to the wavelength wiki!
+WAVE LENGTH
